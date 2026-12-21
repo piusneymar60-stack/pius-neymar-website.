@@ -1,0 +1,557 @@
+
+/* =====================================
+   PIUS PRINCE NEYMAR FOOTBALL PORTFOLIO
+===================================== */
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #080d1b;
+    color: white;
+    line-height: 1.6;
+}
+
+:root {
+    --blue: #004d98;
+    --red: #a50044;
+    --gold: #ffd700;
+    --dark: #080d1b;
+}
+
+/* NAVIGATION */
+header {
+    background: linear-gradient(90deg, #004d98, #a50044);
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: white;
+    font-size: 23px;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+/* =====================================
+   HOME PAGE VIDEO BACKGROUND
+===================================== */
+
+.hero {
+    position: relative;
+    width: 100%;
+    min-height: 95vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    isolation: isolate;
+    background: #080d1b;
+}
+
+.hero-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: -2;
+    animation: videoZoom 18s ease-in-out infinite alternate;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 20, 60, 0.88),
+        rgba(0, 0, 0, 0.48),
+        rgba(100, 0, 40, 0.82)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    padding: 30px;
+    animation: fadeUp 1.5s ease;
+}
+
+.welcome {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 7vw, 75px);
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.hero-button {
+    display: inline-block;
+    background: linear-gradient(90deg, var(--blue), var(--red));
+    color: white;
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 30px;
+    font-weight: bold;
+    border: 2px solid var(--gold);
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: var(--gold);
+    color: #080d1b;
+    transform: scale(1.08);
+}
+
+@keyframes videoZoom {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.12);
+    }
+}
+
+/* SECTION SETTINGS */
+.section {
+    padding: 65px 7%;
+    text-align: center;
+    background: #0d1425;
+}
+
+.dark-section {
+    background: #080d1b;
+}
+
+.section-title {
+    font-size: 32px;
+    color: var(--gold);
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    background: var(--red);
+    margin: 10px auto;
+    border-radius: 5px;
+}
+
+.section-intro {
+    margin-bottom: 25px;
+    color: #ccc;
+}
+
+/* =====================================
+   SMALL ABOUT ME IMAGE
+===================================== */
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    max-width: 850px;
+    margin: auto;
+}
+
+.about-image img {
+    width: 150px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid var(--gold);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+.about-text {
+    max-width: 500px;
+    text-align: left;
+}
+
+.about-text h3 {
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+/* =====================================
+   SMALL INTEREST PICTURES
+===================================== */
+
+.interest-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.interest-card {
+    background: #121e35;
+    padding: 15px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.interest-card:hover {
+    transform: translateY(-7px);
+    border: 1px solid var(--gold);
+}
+
+.interest-card img {
+    width: 100%;
+    max-width: 150px;
+    height: 105px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.interest-card h3 {
+    color: var(--gold);
+    margin-bottom: 8px;
+}
+
+/* =====================================
+   FOOTBALL SKILLS
+===================================== */
+
+.skills-container {
+    max-width: 600px;
+    margin: auto;
+    text-align: left;
+}
+
+.skill {
+    margin-bottom: 20px;
+}
+
+.skill h3 {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+.skill h3 span {
+    color: var(--gold);
+}
+
+.skill-bar {
+    width: 100%;
+    height: 12px;
+    background: #26334c;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.skill-bar div {
+    height: 100%;
+    background: linear-gradient(90deg, var(--blue), var(--red), var(--gold));
+    border-radius: 20px;
+    animation: growBar 2s ease;
+}
+
+@keyframes growBar {
+    from {
+        width: 0;
+    }
+}
+
+/* =====================================
+   SMALL SANTOS GALLERY PICTURES
+===================================== */
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 15px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.gallery-item {
+    background: #121e35;
+    padding: 8px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.gallery-item:hover {
+    transform: scale(1.04);
+    border: 1px solid var(--gold);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+/* =====================================
+   ACHIEVEMENTS
+===================================== */
+
+.info-container,
+.career-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.info-card,
+.career-card {
+    background: #121e35;
+    padding: 22px;
+    border-radius: 12px;
+    border-bottom: 3px solid var(--red);
+    transition: 0.3s;
+}
+
+.info-card:hover,
+.career-card:hover {
+    transform: translateY(-6px);
+    border-bottom-color: var(--gold);
+}
+
+.info-card h3,
+.career-card h3 {
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+/* =====================================
+   DREAMS
+===================================== */
+
+.dream-content {
+    max-width: 700px;
+    margin: auto;
+    padding: 30px;
+    background: linear-gradient(120deg, #004d98, #a50044);
+    border-radius: 15px;
+    border: 2px solid var(--gold);
+}
+
+.dream-content h3 {
+    color: var(--gold);
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+/* =====================================
+   CONTACT FORM
+===================================== */
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 450px;
+    margin: auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #52617c;
+    border-radius: 8px;
+    background: #121e35;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--gold);
+}
+
+.contact-form button {
+    padding: 13px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(90deg, var(--blue), var(--red));
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: var(--gold);
+    color: #080d1b;
+}
+
+/* FOOTER */
+footer {
+    background: linear-gradient(90deg, #004d98, #a50044);
+    text-align: center;
+    padding: 25px 15px;
+}
+
+footer h3 {
+    color: var(--gold);
+    margin-bottom: 8px;
+}
+
+/* GENERAL IMAGE SAFETY */
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =====================================
+   MOBILE PHONE SETTINGS
+===================================== */
+
+@media (max-width: 700px) {
+    .navbar {
+        justify-content: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 80vh;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .section {
+        padding: 45px 5%;
+    }
+
+    .about-container {
+        flex-direction: column;
+    }
+
+    .about-text {
+        text-align: center;
+    }
+
+    .about-image img {
+        width: 130px;
+        height: 150px;
+    }
+
+    .interest-card img {
+        max-width: 130px;
+        height: 95px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-item img {
+        height: 105px;
+    }
+}
+
+/* REDUCE MOTION FOR ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
