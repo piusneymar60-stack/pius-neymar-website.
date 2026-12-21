@@ -555,3 +555,34 @@ img {
         transition-duration: 0.01ms !important;
     }
 }
+
+/* SOCIAL MEDIA LINKS */
+.social-links {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.social-links h3 {
+    color: #f5c542;
+    margin-bottom: 15px;
+}
+
+.social-links a {
+    display: inline-block;
+    margin: 8px;
+    padding: 12px 22px;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    background: linear-gradient(45deg, #e1306c, #833ab4);
+    transition: 0.3s;
+}
+
+.social-links a:last-child {
+    background: #111;
+}
+
+.social-links a:hover {
+    transform: scale(1.08);
+}
