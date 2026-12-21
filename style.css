@@ -594,3 +594,45 @@ img {
     transform: translateY(-5px);
 }
 
+
+/* EXPLORE MY JOURNEY BUTTON */
+
+.journey-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 16px 30px;
+    margin-top: 20px;
+
+    background: linear-gradient(45deg, #ffbd00, #ffe66d);
+    color: #10182b !important;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    text-decoration: none !important;
+    border-radius: 50px;
+    border: 2px solid #fff0a6;
+
+    box-shadow: 0 0 15px #ffbd0080;
+    transition: all 0.3s ease;
+}
+
+.journey-btn span {
+    font-size: 22px;
+    transition: transform 0.3s ease;
+}
+
+.journey-btn:hover {
+    background: linear-gradient(45deg, #087cff, #35d5ff);
+    color: white !important;
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px #087cff90;
+}
+
+.journey-btn:hover span {
+    transform: translateX(6px);
+}

@@ -4,47 +4,247 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>My Football Journey | Pius Neymar</title>
-    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #080d20;
+            color: white;
+        }
+
+        header {
+            padding: 20px;
+            background: #101936;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            color: #ffcc33;
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 30px;
+            letter-spacing: 2px;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            border: 2px solid #ffcc33;
+            padding: 9px 18px;
+            border-radius: 25px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 90px 20px;
+            background:
+                linear-gradient(120deg,
+                rgba(0, 40, 120, 0.95),
+                rgba(130, 0, 35, 0.9)),
+                #101936;
+        }
+
+        .hero h1 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: clamp(48px, 9vw, 85px);
+            letter-spacing: 4px;
+            color: #ffcc33;
+            text-shadow: 0 0 20px #ffcc3370;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: 15px auto;
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        .hero span {
+            color: #50d9ff;
+            font-weight: 800;
+        }
+
+        .journey {
+            max-width: 950px;
+            margin: auto;
+            padding: 55px 20px;
+        }
+
+        .journey-card {
+            padding: 30px;
+            margin: 25px 0;
+            border-radius: 20px;
+            background: linear-gradient(135deg, #172b50, #281b43);
+            border-left: 6px solid #ffcc33;
+            box-shadow: 0 10px 30px #00000050;
+            transition: 0.3s;
+        }
+
+        .journey-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 15px 35px #007bff40;
+        }
+
+        .journey-card h2 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 35px;
+            letter-spacing: 2px;
+            color: #ffcc33;
+            margin-bottom: 12px;
+        }
+
+        .journey-card p {
+            color: #e5eaff;
+            line-height: 1.9;
+            font-size: 15px;
+        }
+
+        .passion {
+            border-color: #28c9ff;
+        }
+
+        .passion h2 {
+            color: #28c9ff;
+        }
+
+        .dreams {
+            border-color: #ff426d;
+        }
+
+        .dreams h2 {
+            color: #ff6485;
+        }
+
+        .inspiration {
+            border-color: #a879ff;
+        }
+
+        .inspiration h2 {
+            color: #b895ff;
+        }
+
+        .motto {
+            text-align: center;
+            padding: 45px 20px;
+            background: linear-gradient(100deg, #073b91, #a40035);
+        }
+
+        .motto h2 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 38px;
+            color: #ffcc33;
+            letter-spacing: 2px;
+        }
+
+        .motto p {
+            margin-top: 12px;
+            font-size: 17px;
+            font-weight: 600;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 13px 28px;
+            background: #ffcc33;
+            color: #101936;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 800;
+            transition: 0.3s;
+        }
+
+        .back-button:hover {
+            background: white;
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 22px;
+            background: #080d20;
+            color: #aeb9d5;
+            font-size: 13px;
+        }
+    </style>
 </head>
+
 <body>
 
-    <nav>
+    <header>
         <h2>PIUS NEYMAR</h2>
         <a href="index.html">HOME</a>
-    </nav>
+    </header>
 
-    <section class="section dark-section">
-        <h1 class="section-title">MY FOOTBALL JOURNEY</h1>
+    <section class="hero">
+        <h1>MY FOOTBALL JOURNEY</h1>
 
         <p>
-            Welcome to my football journey! I am Pius Neymar,
-            a young football enthusiast with big dreams.
+            Welcome to my football journey!
+            I am <span>PIUS NEYMAR</span>, a young
+            football enthusiast with big dreams.
+            This is where my passion, inspiration
+            and ambitions come together.
         </p>
+    </section>
 
-        <h2>MY PASSION</h2>
-        <p>
-            Football inspires me to work hard, improve my skills
-            and become a better player every day.
-        </p>
+    <main class="journey">
 
-        <h2>MY DREAMS</h2>
-        <p>
-            My dream is to become a professional footballer,
-            represent great teams and make my family proud.
-        </p>
+        <div class="journey-card passion">
+            <h2>⚽ MY PASSION</h2>
+            <p>
+                Football inspires me to work hard,
+                improve my skills and become a better
+                player every day. Every practice is
+                another opportunity to learn and grow.
+            </p>
+        </div>
 
-        <h2>MY INSPIRATION</h2>
-        <p>
-            Neymar inspires me with his creativity, confidence
-            and love for football.
-        </p>
+        <div class="journey-card dreams">
+            <h2>🏆 MY DREAMS</h2>
+            <p>
+                My dream is to become a professional
+                footballer, represent great teams and
+                make my family proud. I believe in
+                dedication, patience and hard work.
+            </p>
+        </div>
 
-        <a href="index.html" class="btn">BACK TO HOME</a>
+        <div class="journey-card inspiration">
+            <h2>🌟 MY INSPIRATION</h2>
+            <p>
+                Neymar inspires me with his creativity,
+                confidence and love for football.
+                His journey motivates me to believe
+                in my own football dreams.
+            </p>
+        </div>
+
+    </main>
+
+    <section class="motto">
+        <h2>MY FOOTBALL MOTTO</h2>
+        <p>DREAM BIG. WORK HARD. NEVER GIVE UP.</p>
+
+        <a href="index.html" class="back-button">
+            BACK TO HOME
+        </a>
     </section>
 
     <footer>
-        <p>© 2026 Pius Neymar | My Football Journey</p>
+        © 2026 Pius Neymar | My Football Journey
     </footer>
 
 </body>
