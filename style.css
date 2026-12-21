@@ -557,6 +557,8 @@ img {
 }
 
 /* SOCIAL MEDIA LINKS */
+
+/* SOCIAL MEDIA BUTTONS */
 .social-links {
     margin-top: 30px;
     text-align: center;
@@ -564,25 +566,31 @@ img {
 
 .social-links h3 {
     color: #f5c542;
-    margin-bottom: 15px;
+    margin-bottom: 20px;
 }
 
 .social-links a {
     display: inline-block;
-    margin: 8px;
-    padding: 12px 22px;
-    color: white;
-    text-decoration: none;
-    border-radius: 25px;
+    padding: 13px 25px;
+    margin: 10px;
+    border-radius: 30px;
+    color: white !important;
+    text-decoration: none !important;
     font-weight: bold;
-    background: linear-gradient(45deg, #e1306c, #833ab4);
+    font-size: 16px;
     transition: 0.3s;
 }
 
-.social-links a:last-child {
-    background: #111;
+.social-links a:first-of-type {
+    background: linear-gradient(45deg, #feda75, #d62976, #962fbf, #4f5bd5);
+}
+
+.social-links a:last-of-type {
+    background: #000;
+    border: 1px solid #25f4ee;
 }
 
 .social-links a:hover {
-    transform: scale(1.08);
+    transform: translateY(-5px);
 }
+
