@@ -636,3 +636,9 @@ img {
 .journey-btn:hover span {
     transform: translateX(6px);
 }
+.logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
